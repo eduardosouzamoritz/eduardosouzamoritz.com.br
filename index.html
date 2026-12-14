@@ -110,7 +110,8 @@ h1 em{font-style:italic;color:var(--orange2)}
 
 /* proof strip */
 .proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--navy2)}
-.proof-in{max-width:1180px;margin:0 auto;padding:26px 24px;display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justify-content:center;text-align:center}
+.proof-in{max-width:1180px;margin:0 auto;padding:26px 24px;display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+.proof-row{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:center;justify-content:center}
 .proof span{font-size:.92rem;color:var(--faint);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
 .proof b{color:var(--muted);font-weight:700}
 
@@ -355,8 +356,8 @@ footer{padding:64px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bott
 
 <div class="proof">
   <div class="proof-in">
-    <span>Presença real em</span>
-    <b>São Pedro de Alcântara</b><b>CASAN</b><b>CEIM Cândido</b><b>CEIM São Tomaz de Aquino</b><b>CEIM Lindóia</b><b>EJA Biguaçu</b><b>ITE, São Paulo</b><b>Rádio 105.5 FM</b><b>Podcast Planck</b><b>Entrevista com Anselmo Santana</b><b>Live com Marla Weihs</b><b>COC</b><b>AZ</b><b>Colégio Cubo</b>
+    <div class="proof-row"><span>Presença real em</span><b>São Pedro de Alcântara</b><b>CASAN</b><b>CEIM Cândido</b><b>CEIM São Tomaz de Aquino</b><b>CEIM Lindóia</b><b>EJA Biguaçu</b><b>ITE, São Paulo</b><b>COC Floripa</b><b>AZ Floripa</b><b>Colégio Cubo</b></div>
+    <div class="proof-row"><span>Na mídia e em conversa</span><b>Rádio 105.5 FM</b><b>Entrevista com Anselmo Santana</b><b>Podcast Planck</b><b>Live com Marla Weihs</b></div>
   </div>
 </div>
 
