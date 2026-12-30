@@ -311,6 +311,42 @@ footer{padding:64px 0 calc(96px + max(env(safe-area-inset-bottom,0px),var(--bott
 }
 button.fmt{text-align:left;color:var(--ink);font-family:var(--sans);cursor:pointer;width:100%}
 .fmt.selected{border-color:var(--orange);background:rgba(242,118,10,.08)}
+
+/* Site pessoal de Eduardo Moritz | Fotos na íntegra (Guia 29/12/2026) */
+#quem .retrato img,
+#trajetoria .prova-fotos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+}
+#quem .retrato img[width="760"][height="640"] {
+  aspect-ratio: auto 760 / 640;
+}
+#trajetoria .prova-fotos img[width="1056"][height="940"] {
+  aspect-ratio: auto 1056 / 940;
+}
+#trajetoria .prova-fotos img[width="1320"][height="830"] {
+  aspect-ratio: auto 1320 / 830;
+}
+#quem .retrato {
+  width: 100%;
+  max-width: 762px;
+  justify-self: center;
+}
+#trajetoria .prova-fotos {
+  grid-template-columns: minmax(0, 166fr) minmax(0, 235fr);
+}
+#trajetoria .prova-fotos > figure {
+  min-width: 0;
+}
+@media (max-width: 760px) {
+  #trajetoria .prova-fotos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 </style>
 </head>
 <body>
